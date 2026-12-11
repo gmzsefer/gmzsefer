@@ -18,7 +18,7 @@ I work on machine learning, computer vision and secure, data-driven systems.
 
 ## Tools I use
 
-**Languages:** Python · SQL · JavaScript · C/C++
-**ML & CV:** scikit-learn · TensorFlow · OpenCV · YOLO · MediaPipe · Pandas · NumPy
-**Backend & data:** Flask · PostgreSQL · MySQL · SQL Server · MongoDB
-**Other:** Docker · Git · Linux · Streamlit · Power BI
+- **Languages:** Python · SQL · JavaScript · C/C++
+- **ML & CV:** scikit-learn · TensorFlow · OpenCV · YOLO · MediaPipe · Pandas · NumPy
+- **Backend & data:** Flask · PostgreSQL · MySQL · SQL Server · MongoDB
+- **Other:** Docker · Git · Linux · Streamlit · Power BI
